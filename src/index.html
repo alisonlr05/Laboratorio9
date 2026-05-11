@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Carteles UCR</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Poppins:wght@400;600;700&family=Barlow:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="index.css"/>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+
+  <!--
+    slides-nav maneja la navegación automáticamente.
+    Cada .slide-item es una "página".
+      data-next → texto del botón para avanzar
+      data-prev → texto del botón para volver
+  -->
+  <slides-nav>
+
+    <!-- SLIDE 1: Cartel institucional -->
+    <div class="slide-item"
+         data-next="Ver cartel de señalización">
+      <poster-ucr
+        subtitle="El respeto no se negocia"
+        stop="¡Pará ya de acosar!"
+        qr-url="https://ucr.ac.cr"
+        qr-text="Si necesitas ayuda, escanea este QR"
+        people-img="ucr.jpg"
+        bottom-img="descarga.png"
+        footer-sede="Sede de<br/>Guanacaste"
+      ></poster-ucr>
+    </div>
+
+    <!-- SLIDE 2: Cartel de señalización -->
+    <div class="slide-item"
+         data-prev="Volver al cartel anterior">
+      <sign-ucr rows='[
+        "Aulas 5, 6, 7",
+        "Apoyo Informático",
+        "Servidores",
+        "Laboratorio 1 y 2",
+        "Coordinación<br>Informática Empresarial"
+      ]'></sign-ucr>
+    </div>
+
+  </slides-nav>
+
+</body>
+</html>
